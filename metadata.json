@@ -1,0 +1,6 @@
+{
+  "name": "Terraline Logistics",
+  "description": "An immersive 3D scroll-driven journey following hotel supply logistics from farmland to hospitality kitchens and customer doorsteps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
